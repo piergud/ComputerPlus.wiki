@@ -6,7 +6,7 @@ The wiki is still under construction. Stay tuned!
 Note From Stealth22:
 We're going to be updating this very soon. But if you want to get a head start on integrating your callouts, the process basically is...
 
-- Add the ComputerPlus.dll as a reference to your project
+- Add the ComputerPlus.dll as a reference to your project (don't include it with your release, however, as the feature should be optional; plus, we don't want too many versions of the DLL floating around)
 
 - Use the technique outlined by Albo1125 in his API developer's guide to integrate the two plugin's together
 
