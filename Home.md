@@ -1,26 +1,20 @@
 ## Welcome to the Computer+ Wiki.
+![LSPDFR Computer+](http://i.imgur.com/dt2sMkB.png)
 
-The wiki is still under construction. Stay tuned!
+This wiki contains all information about API functions and integrating your callout with Computer+.
 
+Go to the [Setup](https://github.com/PieRGud/ComputerPlus/wiki/Setup) page to begin.
 
-Note From Stealth22:
-We're going to be updating this very soon. But if you want to get a head start on integrating your callouts, the process basically is...
+**Current Features**
+- Ability to search for persons and vehicles without keys conflicting with other mods.
+- Uses the LSPDFR API to get ped and vehicle information. Also includes info left out of the regular LSPDFR police computer, like times stopped and number of citations.
+- Uses the Traffic Policer API (if it is installed) to also show a vehicle's insurance information.
+- Search fields are automatically filled out with the subject's information during a traffic stop, so all you have to do is press a button!
+- Dynamic backgrounds! Depending on which police vehicle you're in, you'll get a specialized department background. Comes with RDE support.
+- Looks practically identical to the LCPDFR computer (in terms of the layout).
+- [NEW!] Active Calls screen, which shows all callouts sent by Dispatch, even the ones that AI units respond to! (Must have participating callout plugins installed for this to work)
+- [NEW!] Computer+ now has its own API, for callout developers to use!!
 
-- Add the ComputerPlus.dll as a reference to your project (don't include it with your release, however, as the feature should be optional; plus, we don't want too many versions of the DLL floating around)
-
-- Use the technique outlined by Albo1125 in his API developer's guide to integrate the two plugin's together
-
-- Use the ComputerPlusWrapper.cs example class (courtesy of Albo) when calling Computer+ functions
-NOTE: You'll have to check if Computer+ is running first, otherwise LSPDFR will crash. Info on this coming soon, or the gist of it is in Albo's Traffic Policer API guide
-
-- Create a CalloutData object (in the ComputerPlus.API namespace), and call Functions.CreateCallout, passing the data object as a parameter
-
-- That's basically it. Please note, however, that as your callout progresses (and when it ends!), *you* are responsible for updating the status of your callout! The computer cannot track this on it's own, so you have to TELL it when the status changes! (Status = the ECallStatus enum....Dispatched, Unit_Responding, At_Scene, etc)
-
-- In your CalloutNotAccepted() function, it is recommended that you call Functions.AssignCallToAIUnit(), so the call gets taken over by Computer+
-
-- In your End() function, call ConcludeCallout!
-
-- It is recommended that you create a base class (ex. CalloutBase) that inherits the LSPDFR Callout object, so much of the above functions can be taken care of. Each of your callout classes would then in turn, inherit your CalloutBase class. See Stealth22's Inheritance example on the LSPDFR-API GitHub.
-
-Again, more details to be added soon!
+**Planned Improvements**
+- Integration with Albo1125's British Policing Script and soon to be released LSPDFR+.
+- Combining Computer+ and fiskey111's LSPDFR PolicingMDT into one mod.
