@@ -5,4 +5,4 @@ It is imperative that both Computer+ and your project are in the same applicatio
 While following the guide, you may find [this wrapper class](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Example/ExampleCallout/ComputerPlusWrapperClass.cs) to come in handy. 
 Special thanks to Albo for taking the time to make this!
 
-Once you have completed this step, you may continue to the next section.
+Once you have completed this step, you may continue to [the next section](https://github.com/PieRGud/ComputerPlus/wiki/Using-the-API).
