@@ -9,7 +9,7 @@ ___
 
 **One more note:** I've uploaded an example callout. If you just want to look at that, you can find it [here](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Example/ExampleCallout/ExampleCallout.cs).
 
-**Last note I promise:** Consider making a CalloutBase class that the rest of your callouts inherit from. Check out Stealth22's [inheritance example](https://github.com/LMSDev/LSPDFR-API/tree/master/API%20Examples/InheritanceExample) for more info.
+**Last note I promise:** Consider making a CalloutBase class that the rest of your callouts inherit from. This will make your life a lot easier. Check out Stealth22's [inheritance example](https://github.com/LMSDev/LSPDFR-API/tree/master/API%20Examples/InheritanceExample) for more info.
 ___
 
 ### Creating Your Callout
