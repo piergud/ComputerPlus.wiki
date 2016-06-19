@@ -5,7 +5,9 @@ ___
 
 **Note:** I'll be using [the wrapper class](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Example/ExampleCallout/ComputerPlusWrapperClass.cs) throughout this explanation.
 
-**Another note:** I've uploaded an example callout. If you just want to look at that, you can find it [here](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Example/ExampleCallout/ExampleCallout.cs).
+**Another note:** When calling any of the API functions, you _must_ check if Computer+ 1.3.0.0 or higher is running or not. Not doing this will cause crashes. This is covered in [Albo1125's API guide](http://www.lcpdfr.com/forums/topic/60902-using-albo1125s-apis/).
+
+**One more note:** I've uploaded an example callout. If you just want to look at that, you can find it [here](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Example/ExampleCallout/ExampleCallout.cs).
 ___
 
 ### Creating Your Callout
