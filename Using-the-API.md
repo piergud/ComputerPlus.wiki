@@ -3,18 +3,18 @@ So you may have looked at the API already, and you might be thinking, "Well, wha
 This page will explain just that.
 ___
 
-**Note:** I'll be using [the wrapper class](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Example/ExampleCallout/ComputerPlusWrapperClass.cs) throughout this explanation.
+**Note:** I'll be using [the wrapper class](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Examples/ExampleCallout/ComputerPlusWrapperClass.cs) throughout this explanation.
 
 **Another note:** When calling any of the API functions, you _must_ check if Computer+ 1.3.0.0 or higher is running. Not doing this will cause crashes. This is covered in [Albo1125's API guide](http://www.lcpdfr.com/forums/topic/60902-using-albo1125s-apis/).
 
-**One more note:** I've uploaded an example callout. If you just want to look at that, you can find it [here](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Example/ExampleCallout/ExampleCallout.cs).
+**One more note:** I've uploaded an example callout. If you just want to look at that, you can find it [here](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Examples/ExampleCallout/ExampleCallout.cs).
 
 **Last note I promise:** Consider making a CalloutBase class that the rest of your callouts inherit from. This will make your life a lot easier. Check out Stealth22's [inheritance example](https://github.com/LMSDev/LSPDFR-API/tree/master/API%20Examples/InheritanceExample) for more info.
 ___
 
 ### Creating Your Callout
 The first step to integrating your callout with the computer is creating it and getting your unique ID.
-With the use of [the wrapper class](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Example/ExampleCallout/ComputerPlusWrapperClass.cs), this can be done by simply calling
+With the use of [the wrapper class](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Examples/ExampleCallout/ComputerPlusWrapperClass.cs), this can be done by simply calling
 
 `CreateCallout(string CallName, string ShortName, Vector3 Location, int ResponseType, string Description = "", int CallStatus = 1, List<Ped> CallPeds = null, List<Vehicle> CallVehicles = null)`
 
@@ -39,7 +39,7 @@ _ResponseType_ is the response type needed for your callout. Use the **EResponse
 Once the function has created your callout, it will return a Guid. This is what you will use to refer to your callout for the rest of the functions. Store this somewhere your entire class can access.
 
 ### Using the Functions
-In this section, I'll be explaining the use for every other function in [the wrapper class](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Example/ExampleCallout/ComputerPlusWrapperClass.cs).
+In this section, I'll be explaining the use for every other function in [the wrapper class](https://github.com/PieRGud/ComputerPlus/blob/master/API%20Examples/ExampleCallout/ComputerPlusWrapperClass.cs).
 ___
 `UpdateCalloutStatus(Guid ID, int Status)`
 
